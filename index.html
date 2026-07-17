@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Profil - Erslyn</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Profil Mahasiswa</h1>
+    <p>Website sederhana menggunakan HTML, CSS, dan JavaScript</p>
+</header>
+
+<nav>
+    <a href="#home">Beranda</a>
+    <a href="#about">Profil</a>
+    <a href="#skills">Skill</a>
+    <a href="#portfolio">Portofolio</a>
+    <a href="#gallery">Galeri</a>
+    <a href="#kontak">Kontak</a>
+</nav>
+
+<section id="home">
+    <h2>Selamat Datang</h2>
+    <p>Halo! Selamat datang di website profil pribadi saya. Di sini saya membagikan informasi tentang diri saya, keahlian, hobi, mata kuliah favorit, portofolio, galeri, hingga cara menghubungi saya.</p>
+</section>
+
+<section id="about">
+    <h2>Tentang Saya</h2>
+
+    <div class="about-container">
+
+        <div class="about-image">
+            <img src="gambar p.jpeg" alt="Foto Profil">
+        </div>
+
+        <div class="about-content">
+            <h3>Halo, Saya Ni Komang Eri Widiani 👋</h3>
+
+            <p>
+                Saya merupakan mahasiswa Program Studi D3 Komputerisasi Akuntansi
+                yang memiliki minat pada bidang akuntansi, teknologi informasi,
+                serta pengembangan website. Saya senang mempelajari hal-hal baru,
+                terutama yang berkaitan dengan dunia digital dan desain.
+            </p>
+
+            <div class="about-info">
+                <div><strong>👤 Nama</strong><br>Ni Komang Eri Widiani</div>
+                <div><strong>🎓 NIM</strong><br>202512003</div>
+                <div><strong>🏫 Prodi</strong><br>Komputerisasi Akuntansi</div>
+                <div><strong>📍 Alamat</strong><br>simpong Jl. Tg Jepara</div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="about-extra">
+
+        <div class="card">
+            <h3>🎯 Hobi</h3>
+            <ul>
+                <li>Membaca Buku</li>
+                <li>Bermain Game</li>
+                <li>Memasak</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>📚 Mata Kuliah Favorit</h3>
+
+            <table>
+                <tr>
+                    <th>Mata Kuliah</th>
+                    <th>SKS</th>
+                </tr>
+
+                <tr>
+                    <td>Pemrograman Web</td>
+                    <td>3</td>
+                </tr>
+
+                <tr>
+                    <td>Akuntansi Keuangan Menengah</td>
+                    <td>3</td>
+                </tr>
+
+                <tr>
+                    <td>Anti Korupsi</td>
+                    <td>3</td>
+                </tr>
+
+            </table>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="skills">
+    <h2>Skill</h2>
+    <ul class="skill-list">
+        <li>Microsoft Excel</li>
+        <li>Microsoft Word &amp; PowerPoint</li>
+        <li>Dasar HTML &amp; CSS</li>
+        <li>Manajemen Waktu</li>
+        <li>Teliti &amp; Detail Oriented</li>
+    </ul>
+</section>
+
+<section id="portfolio">
+    <h2>Portofolio</h2>
+    <div class="portfolio-grid">
+        <div class="portfolio-item">
+            <img src="gambar infografis.jpeg" alt="Laporan Keuangan Sederhana">
+            <h3>membuat design kemasan</h3>
+            <p>membuat design kemasan minuman.</p>
+        </div>
+        <div class="portfolio-item">
+            <img src="gambar cc.jpeg" alt="Membuat berbagai template di CapCut">
+            <h3>Membuat Video Edit</h3>
+            <p>Membuat berbagai template video edit menggunakan aplikasi CapCut untuk keperluan sosial media.</p>
+        </div>
+        <div class="portfolio-item">
+            <img src="gambar  web.jpeg" alt="Website Profil Pribadi">
+            <h3>Website Profil Pribadi</h3>
+            <p>Website profil ini sendiri, dibuat menggunakan HTML, CSS, dan JavaScript sebagai tugas mata kuliah Pemrograman Web.</p>
+        </div>
+    </div>
+</section>
+
+<section id="gallery">
+    <h2>Galeri</h2>
+    <div class="gallery-grid">
+        <img src="gambar1.jpeg" alt="Foto 1">
+        <img src="gambar2.jpeg" alt="Foto 2">
+        <img src="gambar3.jpeg" alt="Foto 3">
+        <img src="gambar4.jpeg" alt="Foto 4">
+        <img src="gambar5.jpeg" alt="Foto 5">
+        <img src="gambar6.jpeg" alt="Foto 6">
+    </div>
+</section>
+
+<section id="kontak">
+    <h2>Hubungi Saya</h2>
+    <form>
+        <label for="nama">Nama</label>
+        <br>
+        <input type="text" id="nama" name="nama">
+        <br>
+
+        <label for="email">Email</label>
+        <br>
+        <input type="email" id="email" name="email">
+        <br>
+
+        <label for="pesan">Pesan</label>
+        <br>
+        <input type="text" id="pesan" name="pesan">
+        <br>
+
+        <button type="submit">Kirim</button>
+    </form>
+
+    <h3>Kontak Lain</h3>
+
+<div class="social-icons">
+    <a href="mailto:komangeriwidiani@email.com" target="_blank">
+        <i class="fas fa-envelope"></i>
+    </a>
+
+    <a href="https://www.instagram.com/hi.ersl____/?utm_source=ig_web_button_share_sheet" target="_blank">
+        <i class="fab fa-instagram"></i>
+    </a>
+
+    <a href="https://discord.gg/pbe4yFJPU" target="_blank">
+        <i class="fab fa-discord"></i>
+    </a>
+
+    <a href="https://wa.me/qr/JWEIKPBEHS4PI1" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+</div>
+</section>
+
+<footer>
+    <p>&copy; <span id="tahun"></span> Pemrograman Web 1</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
